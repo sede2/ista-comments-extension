@@ -24,7 +24,7 @@ Crear una extensión de Chrome (Manifest V3) que:
 - **Fallback:** Si no se encuentra referencia, usar `NOREF`
 
 ### Integración con Backend
-- **API Base URL:** `http://localhost:8000/api` (configurable)
+- **API Base URL:** `https://ista-comments.sede2.es/api`
 - **Endpoint GET:** `/comment/{external_id}` - Obtiene comentarios
 - **Endpoint POST:** `/comment` - Crea nuevo comentario
 - **Headers:** `Accept: application/json`, `Content-Type: application/json`
@@ -96,7 +96,7 @@ ID Generado: 106927548-W-02UEQM
 - Content script para `*://*.idealista.com/inmueble/*`
 - Referencias a iconos (16px, 48px, 128px)
 - Permisos: `activeTab`
-- Host permissions: `http://localhost:8000/*` (para API)
+- Host permissions: `https://ista-comments.sede2.es/*` (para API)
 - **Versión:** 2.0.0 (actualizada con funcionalidad de comentarios)
 
 ---
@@ -347,7 +347,7 @@ ID Generado: 106927548-W-02UEQM
 
 7. **Configuración:**
    - ✅ Manifest V3
-   - ✅ Host permissions para localhost:8000
+   - ✅ Host permissions para ista-comments.sede2.es
    - ✅ .gitignore
 
 ### 🔄 Pendiente de Testing
@@ -403,7 +403,7 @@ ID Generado: 106927548-W-02UEQM
 - ID sigue siendo válido con solo URL ID
 
 ### 5. Backend con Laravel (v2.0)
-**Decisión:** Integrar con API Laravel en localhost:8000
+**Decisión:** Integrar con API Laravel en ista-comments.sede2.es
 **Razón:**
 - Permite persistencia de comentarios
 - Usuario ya tiene backend desarrollado

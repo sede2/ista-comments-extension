@@ -7,7 +7,7 @@
     "activeTab"
   ],
   "host_permissions": [
-    "http://localhost:8000/*"
+    "https://ista-comments.sede2.es/*"
   ],
   "content_scripts": [
     {

@@ -12,7 +12,7 @@
 
 const CONFIG = {
   // API Backend
-  API_BASE_URL: 'http://localhost:8000/api',
+  API_BASE_URL: 'https://ista-comments.sede2.es/api',
   
   // Selectores validados con el HTML real de Idealista
   STATS_BLOCK: '#stats',
