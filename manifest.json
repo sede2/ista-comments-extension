@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Idealista Comments",
+  "version": "2.0.0",
+  "description": "Gestiona comentarios para inmuebles en Idealista",
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "http://localhost:8000/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://*.idealista.com/inmueble/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

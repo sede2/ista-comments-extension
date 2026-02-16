@@ -1,0 +1,396 @@
+/**
+ * Idealista Comments Extension - Styles
+ * 
+ * Estilos diseñados para integrarse perfectamente con el diseño de Idealista.
+ * Reutiliza clases existentes de Idealista y añade estilos específicos para comentarios.
+ */
+
+/* ============================================================================
+   BLOQUE PRINCIPAL
+   ============================================================================ */
+
+/**
+ * Contenedor principal del bloque de comentarios
+ * Reutiliza las clases de Idealista: .ide-box-detail, .overlay-box, .mb-jumbo
+ * pero añade estilos específicos para asegurar consistencia visual
+ */
+.idealista-comments-block {
+  /* Layout y espaciado */
+  margin: 20px 0;
+  padding: 24px;
+  
+  /* Fondo y bordes */
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  
+  /* Sombra sutil para profundidad */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  
+  /* Tipografía base */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, 
+               "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  
+  /* Transición suave para efectos hover */
+  transition: all 0.2s ease;
+}
+
+/* ============================================================================
+   HEADER DE COMENTARIOS
+   ============================================================================ */
+
+.comments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.comments-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.comments-property-id {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 13px;
+  font-weight: 500;
+  color: #7F8B96;
+  background-color: #f5f5f5;
+  padding: 4px 12px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+/* ============================================================================
+   LISTA DE COMENTARIOS
+   ============================================================================ */
+
+.comments-list {
+  margin-bottom: 20px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.comments-loading {
+  text-align: center;
+  padding: 20px;
+  color: #7F8B96;
+  font-style: italic;
+}
+
+.comments-empty {
+  text-align: center;
+  padding: 30px 20px;
+  color: #7F8B96;
+  font-style: italic;
+  background-color: #f9f9fa;
+  border-radius: 4px;
+}
+
+.comment-item {
+  padding: 16px;
+  margin-bottom: 12px;
+  background-color: #f9f9fa;
+  border-radius: 6px;
+  border-left: 3px solid #4A90E2;
+  transition: all 0.2s ease;
+}
+
+.comment-item:hover {
+  background-color: #f0f0f2;
+  border-left-color: #357ABD;
+}
+
+.comment-item:last-child {
+  margin-bottom: 0;
+}
+
+.comment-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.comment-date {
+  font-size: 12px;
+  color: #7F8B96;
+  font-weight: 500;
+}
+
+.comment-text {
+  color: #333333;
+  line-height: 1.6;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+/* ============================================================================
+   FORMULARIO DE COMENTARIOS
+   ============================================================================ */
+
+.comments-form {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.comment-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 4px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, 
+               "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  resize: vertical;
+  min-height: 80px;
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.comment-textarea:focus {
+  outline: none;
+  border-color: #4A90E2;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+.comment-textarea::placeholder {
+  color: #999999;
+}
+
+.comment-submit-btn {
+  margin-top: 12px;
+  padding: 12px 24px;
+  background-color: #4A90E2;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 100%;
+}
+
+.comment-submit-btn:hover {
+  background-color: #357ABD;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.comment-submit-btn:active {
+  background-color: #2868A8;
+  transform: translateY(1px);
+}
+
+.comment-submit-btn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.comment-error {
+  margin-top: 12px;
+  padding: 12px;
+  background-color: #ffe6e6;
+  border: 1px solid #ffcccc;
+  border-radius: 4px;
+  color: #cc0000;
+  font-size: 13px;
+}
+
+/* ============================================================================
+   SCROLLBAR PERSONALIZADO (lista de comentarios)
+   ============================================================================ */
+
+.comments-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.comments-list::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+
+.comments-list::-webkit-scrollbar-thumb {
+  background: #cccccc;
+  border-radius: 4px;
+}
+
+.comments-list::-webkit-scrollbar-thumb:hover {
+  background: #999999;
+}
+
+/* ============================================================================
+   RESPONSIVE - MOBILE
+   ============================================================================ */
+
+/**
+ * Ajustes para pantallas móviles y tablets
+ * Reduce padding y tamaño de fuente para mejor uso del espacio
+ */
+@media (max-width: 768px) {
+  .idealista-comments-block {
+    margin: 16px 0;
+    padding: 16px;
+  }
+  
+  .comments-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  
+  .comments-title {
+    font-size: 18px;
+  }
+  
+  .comments-property-id {
+    font-size: 12px;
+    padding: 3px 10px;
+  }
+  
+  .comment-item {
+    padding: 12px;
+  }
+  
+  .comment-textarea {
+    font-size: 16px; /* Evita zoom en iOS */
+  }
+  
+  .comments-list {
+    max-height: 300px;
+  }
+}
+
+/**
+ * Ajustes para pantallas muy pequeñas (smartphones)
+ */
+@media (max-width: 480px) {
+  .idealista-comments-block {
+    margin: 12px 0;
+    padding: 12px;
+  }
+  
+  .comments-title {
+    font-size: 16px;
+  }
+  
+  .comment-item {
+    padding: 10px;
+  }
+  
+  .comments-list {
+    max-height: 250px;
+  }
+}
+
+/* ============================================================================
+   ACCESIBILIDAD
+   ============================================================================ */
+
+/**
+ * Asegurar que el texto sea seleccionable para copiar
+ */
+.comment-text {
+  user-select: text;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+}
+
+/**
+ * Mejora de contraste para lectores de pantalla
+ */
+@media (prefers-contrast: high) {
+  .idealista-comments-block {
+    border: 2px solid #333333;
+  }
+  
+  .comment-item {
+    border-left-width: 4px;
+  }
+  
+  .comment-submit-btn {
+    border: 2px solid #2868A8;
+  }
+}
+
+/**
+ * Respeto a preferencia de movimiento reducido
+ */
+@media (prefers-reduced-motion: reduce) {
+  .idealista-comments-block,
+  .comment-item,
+  .comment-textarea,
+  .comment-submit-btn {
+    transition: none;
+  }
+}
+
+/* ============================================================================
+   DARK MODE (OPCIONAL - PREPARADO PARA FUTURO)
+   ============================================================================ */
+
+/**
+ * Estilos para modo oscuro (si Idealista lo implementa en el futuro)
+ * Actualmente comentado, pero listo para activar
+ */
+/*
+@media (prefers-color-scheme: dark) {
+  .idealista-comments-block {
+    background-color: #2a2a2a;
+    border-color: #444444;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  }
+  
+  .comments-title {
+    color: #e0e0e0;
+  }
+  
+  .comments-property-id {
+    background-color: #3a3a3a;
+    color: #b0b0b0;
+  }
+  
+  .comment-item {
+    background-color: #333333;
+    border-left-color: #5A9FE8;
+  }
+  
+  .comment-item:hover {
+    background-color: #3a3a3a;
+  }
+  
+  .comment-text {
+    color: #e0e0e0;
+  }
+  
+  .comment-date {
+    color: #999999;
+  }
+  
+  .comment-textarea {
+    background-color: #333333;
+    color: #e0e0e0;
+    border-color: #555555;
+  }
+  
+  .comment-textarea::placeholder {
+    color: #777777;
+  }
+  
+  .comments-empty {
+    background-color: #333333;
+    color: #999999;
+  }
+}
+*/
